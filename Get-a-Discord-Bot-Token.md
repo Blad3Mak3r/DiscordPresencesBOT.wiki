@@ -14,6 +14,7 @@ Once you have created your application, go to the ** Bot ** section within your 
 
 - - -
 
+### Gateway Intents
 Once you have the bot created it is necessary that for the correct functioning of this bot you activate the two privileged Gateway Intents.
 
 ![Application Bot Privileges][APPS_BOT_PRIVILEGES]
